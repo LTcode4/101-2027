@@ -8,7 +8,7 @@ module.exports = configure(() => ({
     errors: true,
   },
 
-  boot: ['gtm', 'sentry', 'vconsole'],
+  boot: ['gtm', 'sentry', 'chunk-reload', 'vconsole'],
 
   css: ['app.scss', 'tailwind.css'],
 
