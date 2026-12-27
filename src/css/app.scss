@@ -1,0 +1,263 @@
+:root {
+  --fs-display: 3.5rem;
+  --fs-title: 1.375rem;
+  --fs-body: 0.875rem;
+  --c-red: #e8413c;
+  --c-green: #3fae5a;
+  --c-white: #fff;
+  --c-black: #000;
+  --c-red-60: rgba(232, 65, 60, 0.6);
+  --c-red-20: rgba(232, 65, 60, 0.2);
+  --c-green-60: rgba(63, 174, 90, 0.6);
+  --c-green-20: rgba(63, 174, 90, 0.2);
+  --c-white-60: rgba(255, 255, 255, 0.6);
+  --c-white-20: rgba(255, 255, 255, 0.2);
+  --c-black-60: rgba(0, 0, 0, 0.6);
+  --c-black-20: rgba(0, 0, 0, 0.2);
+}
+
+body {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+html {
+  touch-action: none;
+}
+html,
+body {
+  overscroll-behavior: none;
+}
+html,
+body {
+  height: 100%;
+}
+html {
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar {
+  display: none;
+}
+body {
+  min-height: calc(100% + 240px);
+}
+#q-app {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;700;900&display=swap');
+body {
+  font-family: 'Noto Sans TC', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+.font-xmas {
+  font-family: 'Fredoka', 'Noto Sans TC', sans-serif;
+  font-weight: 700;
+}
+
+.anim-float {
+  animation: anim-float 3s ease-in-out infinite;
+}
+@keyframes anim-float {
+  50% {
+    transform: translateY(-8%);
+  }
+}
+
+.anim-jelly {
+  animation: anim-jelly 2.4s ease-in-out infinite;
+}
+@keyframes anim-jelly {
+  0%,
+  40%,
+  100% {
+    transform: scale(1, 1);
+  }
+  8% {
+    transform: scale(1.12, 0.88);
+  }
+  16% {
+    transform: scale(0.92, 1.1) translateY(-6%);
+  }
+  24% {
+    transform: scale(1.04, 0.97);
+  }
+  32% {
+    transform: scale(0.99, 1.01);
+  }
+}
+
+.anim-wiggle {
+  animation: anim-wiggle 2.8s ease-in-out infinite;
+}
+@keyframes anim-wiggle {
+  0%,
+  100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
+
+.anim-glow {
+  animation: anim-glow 2.4s ease-in-out infinite;
+}
+@keyframes anim-glow {
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.anim-rise {
+  animation: anim-rise 0.6s cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+@keyframes anim-rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.85);
+  }
+}
+
+.anim-pop {
+  animation: anim-pop 0.45s cubic-bezier(0.3, 1.8, 0.5, 1) both;
+}
+@keyframes anim-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+}
+
+.chubby-btn {
+  border: 3px solid var(--c-black);
+  border-radius: 999px;
+  box-shadow:
+    0 5px 0 var(--c-black),
+    0 8px 14px rgba(0, 0, 0, 0.35);
+  transition:
+    transform 0.12s cubic-bezier(0.3, 1.6, 0.5, 1),
+    box-shadow 0.12s;
+}
+.chubby-btn:active {
+  transform: translateY(4px) scale(1.03, 0.95);
+  box-shadow:
+    0 1px 0 var(--c-black),
+    0 3px 6px rgba(0, 0, 0, 0.35);
+}
+
+.dither-dots {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.5) 0.6px, transparent 0.9px);
+  background-size: 4px 4px;
+}
+
+:root {
+  --c-gold: #ffd36b;
+  --c-blue: #2f8be6;
+  --c-pink: #ff6fb5;
+  --c-night: #05060c;
+}
+
+.dot-panel {
+  border: 3px solid var(--c-white);
+  border-radius: 1.4rem;
+  background: rgba(5, 6, 12, 0.88);
+  box-shadow:
+    0 6px 0 var(--panel-shadow, var(--c-gold)),
+    0 12px 24px rgba(0, 0, 0, 0.6);
+}
+
+.glow-text {
+  text-shadow:
+    0 0 6px rgba(255, 211, 107, 0.8),
+    0 3px 0 #000;
+}
+
+.mrt-badge {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.4rem;
+  height: 2.4rem;
+  padding: 0 0.25rem;
+  border-radius: 0.5rem;
+  border: 3px solid currentColor;
+  background: #fff;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 700;
+  line-height: 1;
+  font-size: 0.8rem;
+}
+
+.night-sky {
+  background: radial-gradient(ellipse at 50% 110%, rgba(47, 139, 230, 0.25), transparent 60%),
+    radial-gradient(ellipse at 50% 0%, rgba(155, 123, 255, 0.18), transparent 55%), var(--c-night);
+}
+
+.cute,
+.cute button,
+.cute input {
+  font-family: 'Huninn', 'Yuanti TC', 'Noto Sans TC', sans-serif;
+  font-weight: 400;
+  font-synthesis: none;
+  letter-spacing: 0.03em;
+}
+.cute {
+  -webkit-text-stroke: 0.07em currentColor;
+  paint-order: stroke fill;
+  stroke-linejoin: round;
+}
+.cute {
+  --led-font: 'Huninn', 'Yuanti TC', 'Noto Sans TC', sans-serif;
+  --btn-dots: radial-gradient(circle, rgb(255 255 255 / 45%) 0.6px, transparent 0.9px) 0 0 / 4px 4px;
+  --btn-ink: radial-gradient(circle, rgb(0 0 0 / 16%) 0.6px, transparent 0.9px) 0 0 / 4px 4px;
+  --c-primary: #ffc83d;
+  --c-primary-ink: #2b1663;
+  --c-second: #7a5ae6;
+  --btn-text-edge: 1.5px 1.5px 0 #2b1663, -1.5px 1.5px 0 #2b1663, 1.5px -1.5px 0 #2b1663,
+    -1.5px -1.5px 0 #2b1663, 0 3px 0 #2b1663;
+  --btn-red: var(--c-primary);
+  --btn-edge: #0b0618;
+  --btn-shadow: 0 5px 0 #0b0618, 0 8px 14px rgb(0 0 0 / 35%);
+  --btn-shadow-down: 0 1px 0 #0b0618, 0 3px 6px rgb(0 0 0 / 35%);
+  --pastel-gold: #ffe08a;
+  --pastel-pink: #ffa8d8;
+  --pastel-lav: #c4b0ff;
+  --pastel-cyan: #9fe8ff;
+  --cute-shadow: 1px 1px 0 #1a0b3a, -1px 1px 0 #1a0b3a, 1px -1px 0 #1a0b3a, -1px -1px 0 #1a0b3a,
+    0 2px 0 #1a0b3a;
+}
+.cute-grad {
+  background: linear-gradient(100deg, #ffe08a, #ffa8d8 45%, #c4b0ff 70%, #9fe8ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 rgb(58 24 99 / 90%)) drop-shadow(0 0 10px rgb(196 176 255 / 60%));
+}
+.cute-wobble {
+  display: inline-block;
+  animation: cute-wobble 2.4s ease-in-out infinite;
+}
+@keyframes cute-wobble {
+  25% {
+    transform: rotate(-3deg) translateY(-2px);
+  }
+  75% {
+    transform: rotate(3deg) translateY(1px);
+  }
+}
+
+.cute button {
+  transition:
+    transform 0.12s cubic-bezier(0.3, 1.6, 0.5, 1),
+    box-shadow 0.12s;
+}
